@@ -1,0 +1,21 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# React
+node_modules/
+dist/
+
+# Django
+db.sqlite3
+
+# System files
+.DS_Store
+Thumbs.db
