@@ -1,0 +1,262 @@
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--cream);
+}
+
+.login-section {
+  min-height: 100vh;
+  padding: 35px 9%;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 18px;
+  width: fit-content;
+}
+
+.login-brand .brand-icon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--lime);
+}
+
+.brand-dot {
+  color: #829f20;
+}
+
+.login-content {
+  width: 100%;
+  max-width: 420px;
+  margin: auto;
+  padding: 65px 0;
+}
+
+.login-eyebrow {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+  color: #829f20;
+}
+
+.login-content h1 {
+  margin-top: 18px;
+  font-size: clamp(32px, 3vw, 43px);
+  line-height: 1.15;
+  letter-spacing: -1.8px;
+}
+
+.login-description {
+  margin: 15px 0 35px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.password-heading {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 9px;
+}
+
+.password-heading label {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.forgot-link {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.password-input {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  border: 1px solid rgba(23, 24, 23, 0.16);
+  border-radius: 9px;
+  background: #fffdf8;
+  padding: 0 12px;
+}
+
+.password-input:focus-within {
+  border-color: #829f20;
+  box-shadow: 0 0 0 3px rgba(199, 242, 58, 0.2);
+}
+
+.password-input input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+}
+
+.password-input button {
+  border: none;
+  background: none;
+  font-size: 12px;
+  font-weight: 700;
+  color: #829f20;
+}
+
+.remember-option {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 23px 0;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.remember-option input {
+  accent-color: var(--black);
+}
+
+.login-submit {
+  width: 100%;
+  height: 52px;
+  background: var(--black);
+  color: var(--cream);
+  border: none;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 18px;
+  font-weight: 700;
+  transition: background 0.2s;
+}
+
+.login-submit:hover {
+  background: #333631;
+}
+
+.login-submit span {
+  color: var(--lime);
+}
+
+.register-prompt {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.register-prompt a {
+  color: var(--black);
+  font-weight: 800;
+}
+
+.login-copyright {
+  margin-top: auto;
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.login-visual {
+  margin: 15px;
+  border-radius: 22px;
+  background: var(--black);
+  color: var(--cream);
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: calc(100vh - 30px);
+  position: relative;
+  overflow: hidden;
+}
+
+.login-visual::before {
+  content: "";
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  border: 1px solid rgba(199, 242, 58, 0.15);
+  border-radius: 50%;
+  top: 20%;
+  right: -150px;
+}
+
+.login-visual::after {
+  content: "";
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border: 1px solid rgba(199, 242, 58, 0.15);
+  border-radius: 50%;
+  top: 30%;
+  right: -70px;
+}
+
+.visual-top,
+.visual-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  color: var(--taupe);
+  z-index: 1;
+}
+
+.visual-main {
+  position: relative;
+  z-index: 1;
+  max-width: 490px;
+}
+
+.visual-tag {
+  display: inline-block;
+  background: var(--lime);
+  color: var(--black);
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.visual-main h2 {
+  font-size: clamp(38px, 5vw, 64px);
+  letter-spacing: -3px;
+  line-height: 1.1;
+  margin-top: 28px;
+}
+
+.visual-main h2 span {
+  color: var(--lime);
+}
+
+.visual-main p {
+  max-width: 380px;
+  margin-top: 22px;
+  color: var(--taupe);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+@media (max-width: 850px) {
+  .login-page {
+    grid-template-columns: 1fr;
+  }
+
+  .login-section {
+    min-height: 100vh;
+  }
+
+  .login-visual {
+    display: none;
+  }
+}
