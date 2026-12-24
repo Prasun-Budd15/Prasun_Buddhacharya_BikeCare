@@ -1,0 +1,269 @@
+.customer-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: var(--cream);
+}
+
+.dashboard-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.dashboard-content {
+  padding: 30px 35px;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.dashboard-welcome {
+  background: var(--lime);
+  border-radius: 16px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.welcome-label,
+.panel-eyebrow {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.dashboard-welcome h2 {
+  font-size: 27px;
+  margin-top: 10px;
+  letter-spacing: -0.8px;
+}
+
+.dashboard-welcome p {
+  font-size: 13px;
+  margin-top: 8px;
+  line-height: 1.7;
+}
+
+.book-service-button {
+  background: var(--black);
+  color: var(--cream);
+  border: none;
+  border-radius: 9px;
+  padding: 14px 20px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.stat-card {
+  background: #fffdf8;
+  border: 1px solid rgba(23, 24, 23, 0.08);
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.stat-label {
+  color: var(--text-secondary);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.stat-card h3 {
+  font-size: 32px;
+  margin-top: 14px;
+  letter-spacing: -1px;
+}
+
+.stat-card p {
+  color: var(--text-secondary);
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.dashboard-lower {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.dashboard-panel {
+  background: #fffdf8;
+  border: 1px solid rgba(23, 24, 23, 0.08);
+  border-radius: 14px;
+  padding: 23px;
+  min-width: 0;
+}
+
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.panel-heading h3 {
+  font-size: 17px;
+  margin-top: 7px;
+}
+
+.panel-eyebrow {
+  color: var(--text-secondary);
+}
+
+.text-button {
+  border: none;
+  background: none;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.bike-placeholder {
+  height: 155px;
+  margin-top: 20px;
+  border-radius: 10px;
+  background: #eeebe2;
+  display: grid;
+  place-items: center;
+}
+
+.bike-placeholder span {
+  font-size: 75px;
+}
+
+.bike-information {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18px;
+}
+
+.bike-information h4,
+.appointment-date h4 {
+  font-size: 14px;
+}
+
+.bike-information p,
+.appointment-date p {
+  color: var(--text-secondary);
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.bike-status {
+  background: rgba(199, 242, 58, 0.25);
+  color: #526b10;
+  padding: 6px 9px;
+  border-radius: 5px;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.bike-mileage {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid rgba(23, 24, 23, 0.1);
+  margin-top: 18px;
+  padding-top: 15px;
+  font-size: 11px;
+}
+
+.bike-mileage span {
+  color: var(--text-secondary);
+}
+
+.appointment-status {
+  background: #f5ead1;
+  color: #92702b;
+  padding: 7px 10px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.appointment-date {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.date-box {
+  width: 58px;
+  height: 65px;
+  background: var(--black);
+  color: var(--cream);
+  border-radius: 9px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
+}
+
+.date-box span {
+  color: var(--lime);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.date-box strong {
+  font-size: 23px;
+}
+
+.appointment-details {
+  margin-top: 25px;
+  border-top: 1px solid rgba(23, 24, 23, 0.1);
+}
+
+.appointment-details p {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 15px;
+  font-size: 11px;
+}
+
+.appointment-details span {
+  color: var(--text-secondary);
+}
+
+.appointment-button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 13px;
+  border: 1px solid rgba(23, 24, 23, 0.15);
+  background: transparent;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+@media (max-width: 1100px) {
+  .dashboard-lower {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 750px) {
+  .dashboard-content {
+    padding: 22px 18px;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-welcome {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
