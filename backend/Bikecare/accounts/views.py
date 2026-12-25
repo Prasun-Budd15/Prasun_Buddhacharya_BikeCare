@@ -8,6 +8,7 @@ from rest_framework import status
 from .serializers import LoginSerializer
 from django.contrib.auth import logout
 from rest_framework.permissions import IsAuthenticated
+from .permissions import IsCustomer, IsMechanic, IsAdministrator
 
 
 class RegisterView(generics.CreateAPIView):
@@ -62,4 +63,31 @@ class CurrentUserView(APIView):
                 "role": user.role,
                 "status": user.status,
             }
+        )
+
+
+class CustomerTestView(APIView):
+    permission_classes = [IsCustomer]
+
+    def get(self, request):
+        return Response(
+            {"message": "Welcome to the customer area!", "role": request.user.role}
+        )
+
+
+class MechanicTestView(APIView):
+    permission_classes = [IsMechanic]
+
+    def get(self, request):
+        return Response(
+            {"message": "Welcome to the mechanic area!", "role": request.user.role}
+        )
+
+
+class AdministratorTestView(APIView):
+    permission_classes = [IsAdministrator]
+
+    def get(self, request):
+        return Response(
+            {"message": "Welcome to the administrator area!", "role": request.user.role}
         )
